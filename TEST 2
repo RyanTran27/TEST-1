@@ -1,0 +1,14 @@
+def linear_search(arr, item):
+    """
+    Search for `item` in `arr` one element at a time.
+    Returns a tuple: (index_found_or_None, number_of_steps_taken)
+    """
+    steps = 0 # TODO: Step 1 - initialize a steps counter to 0
+    for index in range(len(arr)): # TODO: Step 2 - loop through each element of arr, keeping track of its index
+        steps+= 1 # TODO: Step 3 - each time you check an element, increment the steps counter
+            
+        if arr[index] == item: # TODO: Step 4 - if the current element equals item, return (index, steps)
+            return index, steps
+   
+    return None, steps  # TODO: Step 5 - if the loop finishes without finding item, return (None, steps)
+    print(linear_search([2, 5, 8, 12, 16], 12))
